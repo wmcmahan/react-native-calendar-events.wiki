@@ -36,3 +36,19 @@
 | :--------------- | :---------------- | :----------- | :-----------: | :-----------: |
 | **exceptionDate**   | Date           | The start date of a recurring event's exception instance. Used for updating single event in a recurring series | | ✓ |
 | **futureEvents**   | Bool            | If `true` the update will span all recurring events. If `false` it only update the single instance.  | ✓ |  |
+
+### Alarm options:
+
+| Property        | Type            | Description | iOS | Android |
+| :--------------- | :------------------| :----------- | :-----------: | :-----------: | 
+| **date**           | Date or Number    | If a Date is given, an alarm will be set with an absolute date. If a Number is given, an alarm will be set with a relative offset (in minutes) from the start date. | ✓ | ✓ |
+| **structuredLocation** | Object             | The location to trigger an alarm. | ✓ |  |
+
+### Alarm structuredLocation properties:
+
+| Property        | Type            | Description | iOS | Android |
+| :--------------- | :------------------| :----------- | :-----------: | :-----------: |
+| **title**           | String  | The title of the location.| ✓ |  |
+| **proximity** | String             | A value indicating how a location-based alarm is triggered. Possible values: `enter`, `leave`, `none`. | ✓ |  |
+| **radius** | Number             | A minimum distance from the core location that would trigger the calendar event's alarm. | ✓ |  |
+| **coords** | Object             | The geolocation coordinates, as an object with latitude and longitude properties | ✓ |  |
