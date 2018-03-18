@@ -11,6 +11,6 @@ Check with React Native [documention on linking libraries](https://facebook.gith
 react-native link
 ```
 
-## Setup
+## OS Setup
 - [iOS setup](https://github.com/wmcmahan/react-native-calendar-events/wiki/iOS-setup) 
 - [Android setup](https://github.com/wmcmahan/react-native-calendar-events/wiki/Android-setup) 
