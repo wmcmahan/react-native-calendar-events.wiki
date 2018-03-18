@@ -1,7 +1,3 @@
-```javascript
-import RNCalendarEvents from 'react-native-calendar-events';
-```
-
 ### Event Properties
 
 | Property        | Type            | Description | iOS | Android |
