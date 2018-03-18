@@ -19,7 +19,7 @@
 | [**alarms**](#create-calendar-event-with-alarms)          | Array            | The alarms associated with the calendar event, as an array of alarm objects. | ✓ | ✓ |
 | **calendar***    | Object           | The calendar containing the event.| ✓ | ✓ |
 
-<p>* <i>Read only</i>, ** <i>Write only</i> </p>
+<br/>
 
 ### Recurrence Rule properties:
 | Property        | Type            | Description |  iOS | Android |
@@ -29,13 +29,7 @@
 | **occurrence**    | Number           | Number of event occurrences. | ✓ | ✓ |
 | **interval**      | Number           | The interval between events of this recurrence. | ✓ | ✓ |
 
-<p>* <i>Read only</i>, ** <i>Write only</i> </p>
-
-### Options:
-| Property        | Type            | Description |  iOS | Android |
-| :--------------- | :---------------- | :----------- | :-----------: | :-----------: |
-| **exceptionDate**   | Date           | The start date of a recurring event's exception instance. Used for updating single event in a recurring series | | ✓ |
-| **futureEvents**   | Bool            | If `true` the update will span all recurring events. If `false` it only update the single instance.  | ✓ |  |
+<br/>
 
 ### Alarm options:
 
@@ -43,6 +37,8 @@
 | :--------------- | :------------------| :----------- | :-----------: | :-----------: | 
 | **date**           | Date or Number    | If a Date is given, an alarm will be set with an absolute date. If a Number is given, an alarm will be set with a relative offset (in minutes) from the start date. | ✓ | ✓ |
 | **structuredLocation** | Object             | The location to trigger an alarm. | ✓ |  |
+
+<br/>
 
 ### Alarm structuredLocation properties:
 
@@ -52,3 +48,5 @@
 | **proximity** | String             | A value indicating how a location-based alarm is triggered. Possible values: `enter`, `leave`, `none`. | ✓ |  |
 | **radius** | Number             | A minimum distance from the core location that would trigger the calendar event's alarm. | ✓ |  |
 | **coords** | Object             | The geolocation coordinates, as an object with latitude and longitude properties | ✓ |  |
+
+<p>* <i>Read only</i>, ** <i>Write only</i> </p>
