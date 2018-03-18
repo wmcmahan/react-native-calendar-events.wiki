@@ -1,4 +1,4 @@
-### Event Properties
+### Event details
 
 | Property        | Type            | Description | iOS | Android |
 | :--------------- | :---------------- | :----------- | :-----------: | :-----------: |
@@ -49,4 +49,5 @@
 | **radius** | Number             | A minimum distance from the core location that would trigger the calendar event's alarm. | ✓ |  |
 | **coords** | Object             | The geolocation coordinates, as an object with latitude and longitude properties | ✓ |  |
 
+<br/>
 <p>* <i>Read only</i>, ** <i>Write only</i> </p>
