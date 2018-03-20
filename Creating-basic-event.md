@@ -1,4 +1,4 @@
-Creating events is fairly straightforward, although there are slight differences between iOS and Android. Hopefully the following explanation can help clarify.
+Creating events is fairly straightforward. Hopefully the following explanation can help.
 
 ## Basic
 For both iOS and Android the pattern is simple; the event needs a `title` as well as a `startDate` and `endDate`. The `endDate` should also be a date later than the `startDate`.
