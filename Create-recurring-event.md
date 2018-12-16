@@ -16,9 +16,9 @@ Setting the `frequency` of the event gives control over how often the event shou
 ```javascript
 RNCalendarEvents.saveEvent('Title of event', {
   startDate: '2016-08-19T19:26:00.000Z',
-  endDate: '2017-08-19T19:26:00.000Z',
   recurrenceRule: {
-    frequency: 'weekly'
+    frequency: 'weekly',
+    endDate: '2017-08-19T19:26:00.000Z'
   }
 })
 ```
@@ -29,11 +29,11 @@ Adding an `interval` controls the how often the recurrence rule repeats over tim
 ```javascript
 RNCalendarEvents.saveEvent('Title of event', {
   startDate: '2016-08-19T19:26:00.000Z',
-  endDate: '2017-08-19T19:26:00.000Z',
   recurrenceRule: {
     frequency: 'weekly',
     occurrence: 52,
-    interval: 2
+    interval: 2,
+    endDate: '2017-08-19T19:26:00.000Z'
   }
 })
 ```
@@ -44,10 +44,10 @@ Setting the `occurrence` defines the number of times an event will repeat. This 
 ```javascript
 RNCalendarEvents.saveEvent('Title of event', {
   startDate: '2016-08-19T19:26:00.000Z',
-  endDate: '2017-08-19T19:26:00.000Z',
   recurrenceRule: {
     frequency: 'weekly',
-    occurrence: 52
+    occurrence: 52,
+    endDate: '2017-08-19T19:26:00.000Z'
   }
 })
 ```
@@ -58,7 +58,6 @@ If you do not wish the event to repeat forever, an `endDate` can be defined. Thi
 ```javascript
 RNCalendarEvents.saveEvent('Title of event', {
   startDate: '2016-08-19T19:26:00.000Z',
-  endDate: '2017-08-19T19:26:00.000Z',
   recurrenceRule: {
     frequency: 'weekly',
     endDate: '2017-08-19T19:26:00.000Z'
